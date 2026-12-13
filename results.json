@@ -1,0 +1,92 @@
+[
+  {
+    "answer": "Imagine you are trying to organize thousands of books in a giant library. \n\n* **Traditional databases** are like a strict filing cabinet. They organize books by exact keywords, titles, or categories (e.g., *Find every book with the exact word \"dog\" in the title*). If you misspell a word or search for \"puppy,\" a traditional database might completely miss it.\n* **Vector databases**, on the other hand, understand **meaning and context**. \n\nHere is how they work in simple terms:\n\n---\n\n### 1. Turning Data into \"Vectors\" (Lists of Numbers)\nComputers don't understand words, images, or audio the way humans do. To fix this, AI models convert data into long strings of numbers called **vectors** (or **embeddings**). \n\nThink of these numbers as GPS coordinates on a giant, multi-dimensional \"meaning map\":\n* Words with similar meanings are placed **close to each other** on the map. \n* Words with different meanings are placed **far apart**.\n\nFor example, on this map, the coordinates for *\"puppy\"* and *\"dog\"* will be right next to each other. The coordinates for *\"king\"* and *\"queen\"* will also be close, and the relationship (or distance) between them can even capture concepts like gender or royalty.\n\n### 2. How a Vector Database Works\nWhen you search a vector database, it doesn't look for exact word matches. Instead, it:\n1. Converts your search question into a vector (numbers).\n2. Instantly measures the \"distance\" between your search vector and all the other vectors stored in its database.\n3. Returns the items that are **closest** to your search in meaning.\n\n### Real-World Example\nIf you search a normal database for *\"How do I fix my leaky kitchen sink?\"*, it looks for those exact words. \n\nIf you search a **vector database**, it understands *what* you mean. It can instantly find a troubleshooting guide titled *\"Plumbing repairs for dripping faucets,\"* even though not a single word matches your original search query, because the *meaning* is the same.\n\n### Why Are They So Popular Now?\nVector databases are the engine behind modern **AI applications**, such as:\n* **AI Chatbots (like ChatGPT):** They use vector databases to quickly search through thousands of documents to find the exact context they need to answer your questions accurately.\n* **Recommendation Systems:** Spotify and Netflix use them to find songs or movies that \"feel\" similar to ones you already like.\n* **Image Search:** Letting you upload a photo and find visually similar products online.",
+    "tools_called": [],
+    "llm_steps": 1,
+    "tool_steps": 0,
+    "seconds": 6.77,
+    "trace": [],
+    "id": "Q1",
+    "expected_tool": "Wikipedia",
+    "question": "Explain vector databases in simple terms."
+  },
+  {
+    "answer": "Here are some recent papers related to **Retrieval-Augmented Generation (RAG)** sourced from arXiv:\n\n1. **Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments**  \n   * **Authors:** (Available on arXiv)  \n   * **Summary:** This paper describes a RAG-based system applied to the GermEval 2025 Shared Task for detecting and categorizing positive expressions in German YouTube comments. The authors utilize a few-shot dense retriever setup to select relevant training examples as demonstrations for large language models, experimenting with XML-style and CoNLL-style output formats.  \n   * **arXiv Link:** [2612.17109v1](http://arxiv.org/abs/2612.17109v1)\n\n2. **Can Coding Agents Build Search Engines?**  \n   * **Authors:** (Available on arXiv)  \n   * **Summary:** This paper introduces *Search-Engine Bench*, a new benchmark for evaluating coding agents on tasks across the modern search stack. The benchmark includes tasks on building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation (RAG) systems.  \n   * **arXiv Link:** [2612.16984v1](http://arxiv.org/abs/2612.16984v1)\n\n3. **The Knowledge-Context Protocol for Chemistry**  \n   * **Authors:** (Available on arXiv)  \n   * **Summary:** Addressing limitations in standard RAG—where retrieved text can be disconnected and difficult to verify—this paper proposes the Knowledge-Context Protocol (KCP). Built on the Model Context Protocol, KCP packages ontologies as callable cartridges with search and reasoning tools to help track and verify assertions at inference time.  \n   * **arXiv Link:** [2612.16751v1](http://arxiv.org/abs/2612.16751v1)\n\n4. **Near-Miss Detection Verification with Retrieval-Augmented Vision Language Models**  \n   * **Authors:** (Available on arXiv)  \n   * **Summary:** This paper explores a retrieval-augmented, human-in-the-loop framework for verifying traffic near-misses from video analytics. It combines an exemplar retriever (which selects previously reviewed events for few-shot prompting) with an ensemble of vision-language models (VLMs) to reduce false alarms.  \n   * **arXiv Link:** [2612.16462v1](http://arxiv.org/abs/2612.16462v1)",
+    "tools_called": [
+      "arxiv_search",
+      "arxiv_search",
+      "arxiv_search"
+    ],
+    "llm_steps": 4,
+    "tool_steps": 3,
+    "seconds": 18.93,
+    "trace": [
+      "LLM -> tool call: arxiv_search({'query': 'retrieval augmented generation'})",
+      "Tool result [arxiv_search]: - MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search (2026-12-10)\n  Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multim...",
+      "LLM -> tool call: arxiv_search({'query': 'retrieval-augmented generation RAG'})",
+      "Tool result [arxiv_search]: - MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search (2026-12-10)\n  Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multim...",
+      "LLM -> tool call: arxiv_search({'query': '\"retrieval-augmented\"'})",
+      "Tool result [arxiv_search]: - Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments (2026-12-10)\n  We present our system for the GermEval 2025 Shared Task on Candy Speech Detection, which focuses on identif..."
+    ],
+    "id": "Q2",
+    "expected_tool": "arXiv",
+    "question": "Find recent arXiv papers about retrieval augmented generation."
+  },
+  {
+    "answer": "Here are a few publication records related to graph neural networks retrieved from Crossref:\n\n1. **Review of Bidirected Graph Neural Networks and Multidirected Graph Neural Networks**\n   - **Author:** Takaaki Fujita\n   - **Year:** 2025\n   - **DOI:** [10.36227/techrxiv.174889082.28798268/v2](https://doi.org/10.36227/techrxiv.174889082.28798268/v2)\n\n2. **Graph Neural Networks: Graph Classification** (from *Graph Neural Networks: Foundations, Frontiers, and Applications*)\n   - **Author:** Christopher Morris\n   - **Year:** 2022\n   - **DOI:** [10.1007/978-981-16-6054-2_9](https://doi.org/10.1007/978-981-16-6054-2_9)\n\n3. **Graph Neural Networks: Graph Generation** (from *Graph Neural Networks: Foundations, Frontiers, and Applications*)\n   - **Author:** Renjie Liao\n   - **Year:** 2022\n   - **DOI:** [10.1007/978-981-16-6054-2_11](https://doi.org/10.1007/978-981-16-6054-2_11)\n\n4. **Review of Blockchain Application With Graph Neural Networks, Graph Convolutional Networks and Convolutional Neural Networks**\n   - **Authors:** Amy Ancelotti, Claudia Liason\n   - **Year:** 2024\n   - **DOI:** [10.2139/ssrn.4971275](https://doi.org/10.2139/ssrn.4971275)",
+    "tools_called": [
+      "crossref_search"
+    ],
+    "llm_steps": 2,
+    "tool_steps": 1,
+    "seconds": 6.05,
+    "trace": [
+      "LLM -> tool call: crossref_search({'query': 'graph neural networks'})",
+      "Tool result [crossref_search]: - Review of Bidirected Graph Neural Networks and Multidirected Graph Neural Networks. Takaaki Fujita.  (2025). DOI: https://doi.org/10.36227/techrxiv.174889082.28798268/v1\n- Review of Bidirected Graph Neural Networks and Multidirected Graph Neural Networks. Takaaki Fujita.  (2025). DOI: https://doi...."
+    ],
+    "id": "Q3",
+    "expected_tool": "Crossref",
+    "question": "Find Crossref publication records about graph neural networks."
+  },
+  {
+    "answer": "The result of the calculation is **675**. \n\nHere is the step-by-step breakdown:\n1. First, calculate the multiplication in the parentheses: $125 \\times 4 = 500$\n2. Next, calculate the division: $350 / 2 = 175$\n3. Finally, add the two results together: $500 + 175 = 675$",
+    "tools_called": [
+      "calculate"
+    ],
+    "llm_steps": 2,
+    "tool_steps": 1,
+    "seconds": 1.75,
+    "trace": [
+      "LLM -> tool call: calculate({'expression': '(125 * 4) + 350 / 2'})",
+      "Tool result [calculate]: (125 * 4) + 350 / 2 = 675.0..."
+    ],
+    "id": "Q4",
+    "expected_tool": "Calculator",
+    "question": "Calculate (125 * 4) + 350 / 2."
+  },
+  {
+    "answer": "Here is a short research overview of vector databases, a key foundational paper, and two prominent research gaps in the field.\n\n---\n\n### 1. Research Overview of Vector Databases\nVector databases are specialized data management systems designed to store, index, and query high-dimensional vector embeddings efficiently. These embeddings are dense numerical representations of unstructured data—such as text, images, audio, and video—generated by machine learning models (e.g., Large Language Models or computer vision encoders).\n\nUnlike traditional relational databases that query data using exact matches or structured filters (e.g., SQL equality or range queries), vector databases rely on **Approximate Nearest Neighbor (ANN)** search. Given a query vector, the system retrieves the closest vectors in the database based on distance metrics like Cosine Similarity, Euclidean distance ($L_2$), or Inner Product. \n\nCore components of a vector database include:\n*   **Indexing Algorithms:** Techniques to organize high-dimensional space to avoid exhaustive linear scans (e.g., graph-based methods like HNSW, tree-based methods, and product quantization).\n*   **Storage and Hardware Optimization:** Managing large memory footprints, utilizing SIMD instructions, and leveraging GPUs/accelerators for fast distance computations.\n*   **Hybrid Search Integration:** Combining traditional scalar filtering (metadata filtering) with vector similarity search to support realistic enterprise workloads (e.g., \"Find documents similar to X *and* published after 2023\").\n\n---\n\n### 2. Relevant Paper\nA foundational comprehensive survey in this area is:\n*   **Title:** *Survey of vector database management systems*\n*   **Authors:** James Jie Pan, Jianguo Wang, and Guoliang Li\n*   **Publication:** *The VLDB Journal* (2024)\n*   **DOI:** [10.1007/s00778-024-00864-x](https://doi.org/10.1007/s00778-024-00864-x)\n*   **Summary:** This paper provides a systematic taxonomy and architecture-level evaluation of modern vector database management systems (VDBMSs), reviewing index structures, query optimization, storage models, and hardware acceleration techniques.\n\n---\n\n### 3. Two Possible Research Gaps\n\n#### Gap 1: Efficient Dynamic Updates in Graph-Based Indexes (e.g., HNSW) Under High-Throughput Streaming Workloads\n*   **Context:** Hierarchical Navigable Small World (HNSW) graphs are the gold standard for high-recall ANN search. However, they are predominantly optimized for static or append-heavy datasets.\n*   **The Gap:** When workloads involve frequent, real-time deletions, updates, and heavy insertions (e.g., live recommendation systems or conversational memory buffers), maintaining graph connectivity requires expensive local restructuring. Current vector databases either suffer from \"degraded recall\" over time due to stale/deleted nodes or experience severe throughput bottlenecks from lock contention during concurrent index mutations. Designing dynamic, self-healing graph indexes with low lock overhead and minimal recall degradation remains an open challenge.\n\n#### Gap 2: Cost-Effective, Hardware-Aware Hybrid Search (Vector + Complex Metadata)\n*   **Context:** Enterprise applications rarely search vectors in isolation; they almost always require strict metadata filtering (e.g., role-based access control, tenant isolation, or date ranges).\n*   **The Gap:** Existing systems typically handle hybrid search using either *pre-filtering* (filtering metadata first, which can break graph traversal paths if too few elements remain) or *post-filtering* (performing ANN search first, then filtering, which can return too few results if the matches don't satisfy the metadata criteria). While some systems use decoupled relational-vector engines, optimizing the query optimizer to dynamically choose between inverted indexes, B-trees, and vector graphs based on selectivity ratios—especially under tight memory and latency constraints—is underdeveloped and lacks robust theoretical cost models.",
+    "tools_called": [
+      "arxiv_search",
+      "arxiv_search",
+      "arxiv_search",
+      "crossref_search"
+    ],
+    "llm_steps": 5,
+    "tool_steps": 4,
+    "seconds": 14.72,
+    "trace": [
+      "LLM -> tool call: arxiv_search({'query': 'vector database survey index retrieval'})",
+      "Tool result [arxiv_search]: - MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search (2026-12-10)\n  Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multim...",
+      "LLM -> tool call: arxiv_search({'query': 'vector database survey index approximate nearest neighbor search'})",
+      "Tool result [arxiv_search]: - MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search (2026-12-10)\n  Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multim...",
+      "LLM -> tool call: arxiv_search({'query': 'vector database approximate nearest neighbor survey'})",
+      "Tool result [arxiv_search]: - Learning Electron Densities for Quantum-Informed Modeling of Biological Systems (2026-12-10)\n  All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate th...",
+      "LLM -> tool call: crossref_search({'query': 'vector database management systems evaluation survey'})",
+      "Tool result [crossref_search]: - Survey of vector database management systems. James Jie Pan, Jianguo Wang, Guoliang Li. The VLDB Journal (2024). DOI: https://doi.org/10.1007/s00778-024-00864-x\n- Database Management Systems: A Comprehensive Survey. Ranjana Kapila. Journal of Advanced Research in Computer Technology &amp; Software..."
+    ],
+    "id": "Q5",
+    "expected_tool": "Multi-tool",
+    "question": "Give me a short research overview of vector databases, find a relevant paper, and explain two possible research gaps."
+  }
+]
